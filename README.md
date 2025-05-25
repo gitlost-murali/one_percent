@@ -8,6 +8,10 @@ Becoming 1% better at everything I want. Starting from Aug 2nd, I will note my p
   <img src="https://jamesclear.com/wp-content/uploads/2015/08/tiny-gains-graph-700x700.jpg" width="316" height="292"/>
 </p>
 
+### RL
+
+- [X] [Structuring rewards in interleaved toolcalls: An Empirical Study on Reinforcement Learning for Reasoning-Search Interleaved LLM Agents](https://arxiv.org/pdf/2505.15117)
+
 ### VLM Papers
 
 - [ ] [Building and better understanding vision-language
