@@ -12,6 +12,7 @@ Becoming 1% better at everything I want. Starting from Aug 2nd, I will note my p
 
 - [X] [Structuring rewards in interleaved toolcalls: An Empirical Study on Reinforcement Learning for Reasoning-Search Interleaved LLM Agents](https://arxiv.org/pdf/2505.15117)
 - [X] [Continual Learning via Real-Time RL for Agents](https://rllm-project.com/post.html?post=realtime_rl.md)
+- [ ] [Your Efficient RL Framework Secretly Brings You Off-Policy RL Training](https://fengyao.notion.site/off-policy-rl)
 
 ### VLM Papers
 
